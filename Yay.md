@@ -7,3 +7,5 @@ Welcome to the soa_group2 wiki!
     While(True){
       Gaming();
     }
+
+[Our Home](Home)
