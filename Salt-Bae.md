@@ -1,1 +1,0 @@
-![Salt Bae](http://cdn0.dailydot.com/cache/9f/c9/9fc952f057333d795745ecd509f8219c.jpg)
