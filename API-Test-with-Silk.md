@@ -24,6 +24,43 @@
 
 * Start Silk
 
-![](https://firebasestorage.googleapis.com/v0/b/gpsprojecttest.appspot.com/o/client4.png?alt=media&token=e5643062-c4fa-48f9-bc35-f6d5f346f8c6)
+![](https://firebasestorage.googleapis.com/v0/b/gpsprojecttest.appspot.com/o/client4.png?alt=media&token=d2646c3a-be36-4b9e-91db-b63cf92cdd49)
 
-* and see running result. ![](https://firebasestorage.googleapis.com/v0/b/gpsprojecttest.appspot.com/o/pass.png?alt=media&token=6a2969ca-f6e2-498a-be3b-81a7ef0db5ff)
+======
+
+### response.json   
+```
+{"id": 1, "name": "somkiat1"}
+```
+
+### get_user_by_id.md
+```
+# Get user information by ID
+
+This can be run with `silk -silk.url="http://localhost:8882"`
+
+## `GET user/1`
+
+Perform a find user information with id `1`.
+
+===
+
+* `Status: 200`
+* `Content-Type: "application/json"`
+    ```
+{"id": 1, "name": "somkiat1"}
+    ```
+```
+
+### test.yaml
+```
+-  request:
+      method: GET
+      url: /user/1
+
+   response:
+      status: 200
+      headers:
+         content-type: application/json
+      file: response.json
+```
