@@ -53,7 +53,7 @@ Perform a find user information with id `1`.
 ```
 
 ### test1.md
-![](https://firebasestorage.googleapis.com/v0/b/sampletest-5f46a.appspot.com/o/r1.PNG?alt=media&token=9b1508dd-063f-4b7b-bc79-37d474d58999)
+![](https://firebasestorage.googleapis.com/v0/b/sampletest-5f46a.appspot.com/o/r1.PNG?alt=media&token=850f47ea-0a3c-43b0-a1e1-6cc44d02eb92)
 
 ```
 # Get user information by ID
