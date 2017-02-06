@@ -53,6 +53,8 @@ Perform a find user information with id `1`.
 ```
 
 ### test1.md
+![](https://firebasestorage.googleapis.com/v0/b/sampletest-5f46a.appspot.com/o/r1.PNG?alt=media&token=9b1508dd-063f-4b7b-bc79-37d474d58999)
+
 ```
 # Get user information by ID
 
@@ -74,6 +76,7 @@ Perform a find user information with id `1`.
 ![](https://firebasestorage.googleapis.com/v0/b/sampletest-5f46a.appspot.com/o/1.PNG?alt=media&token=770e7640-eafc-48d6-90f6-cfc949612e4e)
 
 ### test2.md
+![](https://firebasestorage.googleapis.com/v0/b/sampletest-5f46a.appspot.com/o/r2.PNG?alt=media&token=3e101de9-4e49-4158-92ed-0f3d82765242)
 ```
 # Get user information by ID
 
