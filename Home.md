@@ -1,7 +1,11 @@
-Welcome to the soa_group2 wiki!
+#Welcome
 
-### [How to Set Up JAVA_HOME] (https://github.com/up1/soa_group2/wiki/How-to-Set-Up-JAVA_HOME)
-### [How to Set Up MAVEN_HOME] (https://github.com/up1/soa_group2/wiki/How-To-Set-Up-MAVEN)
-### [How to Set Up and Run Demo Service] (https://github.com/up1/soa_group2/wiki/How-to-setup-&-run-demo-service)
-### [How to Set Up MYSQL] (https://github.com/up1/soa_group2/wiki/MYSQL)
-### [How to Test API with Silk] (https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
+## Setup & run Spring Boot
+
+* [How to Set Up JAVA_HOME] (https://github.com/up1/soa_group2/wiki/How-to-Set-Up-JAVA_HOME)
+* [How to Set Up MAVEN_HOME] (https://github.com/up1/soa_group2/wiki/How-To-Set-Up-MAVEN)
+* [How to Set Up MYSQL] (https://github.com/up1/soa_group2/wiki/MYSQL)
+* [How to Set Up and Run Demo Service] (https://github.com/up1/soa_group2/wiki/How-to-setup-&-run-demo-service)
+
+## Test api
+*  [How to Test API with Silk] (https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
