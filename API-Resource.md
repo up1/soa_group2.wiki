@@ -8,8 +8,8 @@
 |/sales/cart/:id|GET|get cart information|
 |/sales/cart|POST|create new cart|
 |/sales/cart|PUT|update item in cart|
-|/sales/done|GET|List of item in sale|
-|/sales/done|POST|Complete sale|
+|/sales/done|GET|List of item that will check bill|
+|/sales/done|POST|check bill|
 
 ## Stock
 |Resource|HTTP Method|Description|
