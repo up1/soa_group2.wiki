@@ -9,3 +9,6 @@
 
 ## Test api
 *  [How to Test API with Silk] (https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
+
+## API Design
+*  [API resource]  (https://github.com/up1/soa_group2/wiki/API-Resource)
