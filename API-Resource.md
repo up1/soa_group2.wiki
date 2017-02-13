@@ -49,4 +49,5 @@
 |/member/buyhistory|GET|get member buying hisotory|
 |/member/buyhistory|POST|create new buying history|
 |/member/profile|GET|get member profile|
+|/member/profile?|PUT|update member profile|
 |/member/logout|POST|logout|
