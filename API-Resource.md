@@ -23,7 +23,6 @@
 |Resource|HTTP Method|Description|
 |------------|-------------|------------|
 |/bill|GET|get list of bills|
-|/bill|POST|create new bill|
 |/bill/:id|GET|get bill information|
 |/bill/unpaid|GET|get list of not pay bill|
 |/bill/unpaid|POST|create new bill from current items in cart|
