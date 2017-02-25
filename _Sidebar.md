@@ -1,0 +1,17 @@
+### Navigation
+
+* Spring Boot
+    * [How to Set Up JAVA_HOME] (https://github.com/up1/soa_group2/wiki/How-to-Set-Up-JAVA_HOME)
+    * [How to Set Up MAVEN_HOME] (https://github.com/up1/soa_group2/wiki/How-To-Set-Up-MAVEN)
+    * [How to Set Up MYSQL] (https://github.com/up1/soa_group2/wiki/MYSQL)
+    * [How to Set Up and Run Demo Service] (https://github.com/up1/soa_group2/wiki/How-to-setup-&-run-demo-service)
+    * [Running Demo Service with own server] (https://github.com/up1/soa_group2/wiki/Web-App-user-service-Test)
+
+* API Testing
+    *  [How to Test API with Silk] (https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
+
+* API Design
+    *  [API Requirement] (https://github.com/up1/soa_group2/wiki/API-Requirement)
+    *  [API Resource]  (https://github.com/up1/soa_group2/wiki/API-Resource)
+    *  [API State Transition] (https://github.com/up1/soa_group2/wiki/API-State-Transition)
+    *  [API Blueprint] (https://github.com/up1/soa_group2/wiki/API-Blueprint)
