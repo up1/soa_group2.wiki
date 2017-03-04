@@ -1,7 +1,7 @@
-open cmd and follow
+1. เปิด Command Line ขึ้นมา
 
-* set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_111    <-------- version
+2. ใช้คำสั่ง `set JAVA_HOME=C:\Program Files\Java\<เวอร์ชั่นของ Java>` เพื่อสร้าง Environment Variable ที่มีชื่อว่า JAVA_HOME
 
-* set PATH=.;%JAVA_HOME%\bin;%PATH%
+3. ใช้คำสั่ง `set PATH=.;%JAVA_HOME%\bin;%PATH%` เพื่อเพิ่ม Java ลงใน Environment Path
 
-* javac -version
+4. ใช้คำสั่ง `javac -version` เพื่อตรวจสอบความถูกต้อง
