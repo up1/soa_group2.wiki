@@ -3,7 +3,7 @@
 * Spring Boot
     * [How to Set Up JAVA_HOME] (https://github.com/up1/soa_group2/wiki/How-to-Set-Up-JAVA_HOME)
     * [How to Set Up MAVEN_HOME] (https://github.com/up1/soa_group2/wiki/How-To-Set-Up-MAVEN)
-    * [How to Set Up MYSQL] (https://github.com/up1/soa_group2/wiki/MYSQL)
+    * [How to Set Up MYSQL] (https://github.com/up1/soa_group2/wiki/How-to-setup-MYSQL)
     * [How to Set Up and Run Demo Service] (https://github.com/up1/soa_group2/wiki/How-to-setup-&-run-demo-service)
     * [Running Demo Service with own server] (https://github.com/up1/soa_group2/wiki/Web-App-user-service-Test)
 
