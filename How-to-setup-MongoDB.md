@@ -5,6 +5,6 @@
 2. เมื่อติดตั้ง MongoDB เสร็จแล้วทำการตั้ง Environment Path เพื่อความสะดวกในการใช้งาน ส่วนใหญ่ MongoDB ติดตั้งอยู่ที่ 
    `C:\Program Files\MongoDB\`
 
-3. การใช้งาน MongoDB ต้องทำการเปิด MongoDB Server ก่อน โดยสามารถใช้คำสั่ง `mongod` ใน Command Line เพื่อเปิดใช้งาน
+3. การใช้งาน MongoDB ต้องทำการเปิด MongoDB Server ก่อน โดยสามารถใช้คำสั่ง `mongod` ใน Command Line เพื่อเปิดใช้งาน (เปิดค้างเอาไว้)
 
-4. สามารถติดต่อและใช้งาน MongoDB ผ่านทาง Command Line ด้วยคำสั่ง `mongo` 
+4. สามารถติดต่อและใช้งาน MongoDB ผ่านทาง Command Line ด้วยคำสั่ง `mongo` (เปิด CMD หน้าต่างใหม่)
