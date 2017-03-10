@@ -22,10 +22,12 @@ Category เป็น Collection ที่เก็บข้อมูลปร�
 ## Java Model
 
 ``` java
+public class Category{
     private String id;
     private String current;
     private ArrayList<String> parents;
     private ArrayList<String> childs;
+}
 ```
 
 ## Example
