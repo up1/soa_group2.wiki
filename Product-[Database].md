@@ -25,6 +25,7 @@ Product เป็น Collection ที่เก็บเกี่ยวกับ
 
 ## Java Model
 ``` java
+public class Product{
     private String id;
     private String name;
     private String detail;
@@ -34,6 +35,7 @@ Product เป็น Collection ที่เก็บเกี่ยวกับ
     private Long saleDate;
     private Long editDate;
     private Category category;
+}
 ```
 
 ## Example
