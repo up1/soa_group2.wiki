@@ -8,6 +8,7 @@ Category เป็น Collection ที่เก็บข้อมูลปร�
 * current : ชื่อของประเภทสินค้าปัจจุบัน
 * parents : array ของชื่อป่่่่ระเภทสินค้าที่ category นี้สืบทอดมา
 * childs : array ของชื่อป่่่่ระเภทสินค้าที่สืบทอด category นี้
+
 ## Schema
 ``` json
 {
