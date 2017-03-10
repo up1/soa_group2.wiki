@@ -1,7 +1,7 @@
 # Product
 Product เป็น Collection ที่เก็บเกี่ยวกับสินค้าที่มีผู้ประกาศขายลงในระบบ
 
-## Constraint
+## Constaint
 * id : รหัสสินค้าสร้างขึ้นจากการสุ่มขึ่นมาและต้องไม่ซ้ำกัน
 * amount : จำนวนสินค้าต้องไม่เป็นจำนวนติดลบ
 * saleDate & editDate : ต้องเป็น Unix Timestamp
@@ -19,7 +19,7 @@ Product เป็น Collection ที่เก็บเกี่ยวกับ
     "owner" : "Username ของผู้ขายส",
     "saleDate" : "วันแรกที่สินค้าถูกประกาศขาย",
     "editDate" : "วันล่าสุดที่รายละเอียดของสินค้าถูกแก้ไข",
-    "category" : "ประเภทสินค้า"
+    "category" : {"ประเภทสินค้า"}
 }
 ```
 
@@ -45,8 +45,8 @@ Product เป็น Collection ที่เก็บเกี่ยวกับ
     "price" : "30000",
     "amount" : "1",
     "owner" : "kanathips",
-    "saleDate" : "",
-    "editDate" : "",
+    "saleDate" : "123213231",
+    "editDate" : "123123123",
     "category" : {"current" : "Smart Phone", "parent" : ["IT"]}
 }
 ```
