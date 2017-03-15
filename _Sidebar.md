@@ -15,3 +15,7 @@
     *  [API Resource](https://github.com/up1/soa_group2/wiki/API-Resource)
     *  [API State Transition](https://github.com/up1/soa_group2/wiki/API-State-Transition)
     *  [API Blueprint](https://github.com/up1/soa_group2/wiki/API-Blueprint)
+
+* Database Models
+    * [Product](https://github.com/up1/soa_group2/wiki/Product-%5BDatabase%5D)
+    * [Category](https://github.com/up1/soa_group2/wiki/Category-%5BDatabase%5D)
