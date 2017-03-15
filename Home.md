@@ -14,7 +14,7 @@
 
 ## API Design
 *  [API Requirement](https://github.com/up1/soa_group2/wiki/API-Requirement)
-*  [API Resource] (https://github.com/up1/soa_group2/wiki/API-Resource)
+*  [API Resource](https://github.com/up1/soa_group2/wiki/API-Resource)
 *  [API State Transition](https://github.com/up1/soa_group2/wiki/API-State-Transition)
 *  [API Blueprint](https://github.com/up1/soa_group2/wiki/API-Blueprint)
 
