@@ -5,7 +5,7 @@ Category เป็น Collection ที่เก็บข้อมูลปร�
 
 ## Constraint
 * id : ต้องเป็นค่าที่สุ่มขึ้นและต้องไม่ซ้ำกัน
-* current : ชื่อของประเภทสินค้าปัจจุบัน
+* name : ชื่อของประเภทสินค้าปัจจุบัน
 * parents : array ของชื่อป่่่่ระเภทสินค้าที่ category นี้สืบทอดมา
 * childs : array ของชื่อป่่่่ระเภทสินค้าที่สืบทอด category นี้
 
@@ -13,7 +13,7 @@ Category เป็น Collection ที่เก็บข้อมูลปร�
 ``` json
 {
     "id" : "รหัสประเภทสินค้",
-    "current" : "ชื่อประเภทสินค้า",
+    "name" : "ชื่อประเภทสินค้า",
     "parent" : ["ประเภทสินค้าที่สืบทอดลงมา"],
     "childs" : ["ประเภทสินค้าที่สืบทอด Category นี้"]
 }
@@ -24,7 +24,7 @@ Category เป็น Collection ที่เก็บข้อมูลปร�
 ``` java
 public class Category{
     private String id;
-    private String current;
+    private String name;
     private ArrayList<String> parents;
     private ArrayList<String> childs;
 }
@@ -32,10 +32,14 @@ public class Category{
 
 ## Example
 ``` json
-{
-    "id" : "12",
-    "current" : "Smart Phone",
-    "parent" : ["IT", "Communication"],
-    "child" : ["Case", "Screen Protector"]
-}
+  {
+    "id": "58c946f3198e251b73ecd1ac",
+    "name": "Electronic Accessory",
+    "childs": [
+      "Backup Battery"
+    ],
+    "parents": [
+      "IT"
+    ]
+  }
 ```
