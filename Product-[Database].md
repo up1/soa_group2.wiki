@@ -40,15 +40,24 @@ public class Product{
 
 ## Example
 ``` json
-{
-    "id" : "213",
-    "name" : "Iphone 7 Plus 64 GB",
-    "detail" : "Lastest Apple's Product. I just use it for 7 days",
-    "price" : "30000",
-    "amount" : "1",
-    "owner" : "kanathips",
-    "saleDate" : "123213231",
-    "editDate" : "123123123",
-    "category" : {"current" : "Smart Phone", "parent" : ["IT"]}
-}
+  {
+    "id": "58c95380198e9228f7e4c19e",
+    "name": "Nokia Avenger 4000",
+    "detail": "Captain Swear Police edition",
+    "price": 10900,
+    "amount": 420,
+    "owner": "Stan Lee",
+    "saleDate": 1489589120,
+    "editDate": 1489589120,
+    "category": {
+      "id": "58c946f3198e251b73ecd1ac",
+      "name": "Electronic Accessory",
+      "childs": [
+        "Backup Battery"
+      ],
+      "parents": [
+        "IT"
+      ]
+    }
+  }
 ```
