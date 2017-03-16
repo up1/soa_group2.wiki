@@ -9,6 +9,12 @@
 | /cart | POST | create new cart |
 | /cart/{id} | GET | get cart information |
 | /cart/{id} | PUT | update item in cart |
+| /buyhistory | POST | Create a buy history |
+| /buyhistory/{memerId} | GET | Get a list of selected member&#39;s buy history |
+| /buyhistory/{memberId}/{poNumber} | GET | Get an information of selected purchase order |
+| /salehistory | POST | Get a list of |
+| /salehistory/{memberId} | GET | Get a slae history of selected member   |
+| /salehistory/{productId} | GET | Get a product's sale history   |
 
 ## **Stock**
 
@@ -25,12 +31,7 @@
 | /category/{name} | GET | Get a category&#39;s information |
 | /category/{name} | PUT | Modify a selected category&#39;s information |
 | /category/{name} | DELETE | Remove a selected category |
-| /buyhistory | POST | Create a buy history |
-| /buyhistory/{memerId} | GET | Get a list of selected member&#39;s buy history |
-| /buyhistory/{memberId}/{poNumber} | GET | Get an information of selected purchase order |
-| /salehistory | POST | Get a list of |
-| /salehistory/{memberId} | GET | Get a slae history of selected member   |
-| /salehistory/{productId} | GET | Get a product's sale history   |
+
 
 ## **Billing**
 
