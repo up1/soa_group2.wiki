@@ -42,10 +42,10 @@ public class User {
   {
     "username" : "rudiger",
     "name" : "rudiger Lee",
-    "sex" : "male",
-    "birthDate" : "19Aug1993",
-    "address" : "10/3 Ladkarabang, Ladkrabang, bangkok 10520",
+    "sex" : "M",
+    "birthDate" : "19/08/1993",
+    "address" : "52/3 Ladkarabang, Ladkrabang, bangkok 10520",
     "email" : "rudiger@hotmail.com",
-    "tel" : "0895237814"
+    "tel" : "089-523-7814"
   }
 ```
