@@ -17,9 +17,9 @@
 
 ### Sale Service
 
-![Sale Service] (https://github.com/up1/soa_group2/blob/master/Image/sell.jpg?raw=true)
+![Sale Service](https://github.com/up1/soa_group2/blob/master/Image/sell.jpg?raw=true)
 
 
 ### Stock Service
 
-![Stock Service] (https://github.com/up1/soa_group2/blob/master/Image/stock.jpg?raw=true)
+![Stock Service](https://github.com/up1/soa_group2/blob/master/Image/stock.jpg?raw=true)
