@@ -7,13 +7,14 @@
 | /sales/{id} | GET | get selling item information |
 | /sale/category/{categoryName} | GET | Get a list of products  base on category |
 | /cart | POST | create new cart |
+| /cart/{id} | POST | add product to cart |
 | /cart/{id} | GET | get cart information |
 | /cart/{id} | PUT | update item in cart |
 | /buyhistory | POST | Create a buy history |
-| /buyhistory/{memerId} | GET | Get a list of selected member&#39;s buy history |
+| /buyhistory/{memberId} | GET | Get a list of selected member&#39;s buy history |
 | /buyhistory/{memberId}/{poNumber} | GET | Get an information of selected purchase order |
 | /salehistory | POST | Get a list of |
-| /salehistory/{memberId} | GET | Get a slae history of selected member   |
+| /salehistory/{memberId} | GET | Get a sale history of selected member   |
 | /salehistory/{productId} | GET | Get a product's sale history   |
 
 ## **Stock**
@@ -26,6 +27,8 @@
 | /product/{id} | PUT | Update information of stocked product |
 | /product/{id} | DELETE | Remove a selected product from stock |
 | /product/category/{categoryName} | GET | Get a list of products  base on category |
+| /product/image | POST | Add image in stock |
+| /product/image/{productId} | GET | Get image of product |
 | /category | POST | Create additional product&#39;s category |
 | /category | GET | Get a list of product&#39;s categories |
 | /category/{name} | GET | Get a category&#39;s information |
