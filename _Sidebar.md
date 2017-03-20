@@ -17,10 +17,9 @@
     *  [API Blueprint](https://github.com/up1/soa_group2/wiki/API-Blueprint)
 
 * Database Models
-    * [Product](https://github.com/up1/soa_group2/wiki/Product-%5BDatabase%5D)
-    * [Category](https://github.com/up1/soa_group2/wiki/Category-%5BDatabase%5D)
-    * [Cart](https://github.com/up1/soa_group2/wiki/Cart-%5BDatabase%5D)
-    * [PurchaseOrder](https://github.com/up1/soa_group2/wiki/PurchaseOrder-%5BDatabase%5D)
     * [LogIn](https://github.com/up1/soa_group2/wiki/Log-In-%5BDatabase%5D)
     * [User](https://github.com/up1/soa_group2/wiki/User-%5BDatabase%5D)
-
+    * [Category](https://github.com/up1/soa_group2/wiki/Category-%5BDatabase%5D)
+    * [Product](https://github.com/up1/soa_group2/wiki/Product-%5BDatabase%5D)
+    * [Cart](https://github.com/up1/soa_group2/wiki/Cart-%5BDatabase%5D)
+    * [Purchase Order](https://github.com/up1/soa_group2/wiki/PurchaseOrder-%5BDatabase%5D)
