@@ -53,7 +53,7 @@ public class BuyHistory {
     "buyDate" : "123213231",
     "paidDate" : "123213231",
     "payScheduled" : "123299631",
-    "buyProducts" : {[
+    "buyProducts" : [
         {
             "id" : "213",
             "name" : "Iphone 7 Plus 64 GB",
@@ -74,11 +74,11 @@ public class BuyHistory {
             "owner" : "kanathips",
             "saleDate" : "123213231",
             "editDate" : "123123123",
-            "category" : { "current" : "Smart Phone", "parent" : ["IT"] 
+            "category" : { "current" : "Smart Phone", "parent" : ["IT"] }
         } 
-    ]},
+    ],
     "deliveryAddress" : "87 หมู่ 10 ตำบลนครปฐม อำเภอเมือง จังหวัด นครปฐม 73000",
-    "payStatus" : "0",
+    "payStatus" : 0,
     "tel" : "0832926881",
     "email" : "test@gmail.com"
 }
