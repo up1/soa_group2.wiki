@@ -6,7 +6,7 @@ Product เป็น Collection ที่เก็บเกี่ยวกับ
 * amount : จำนวนสินค้าต้องไม่เป็นจำนวนติดลบ
 * saleDate & editDate : ต้องเป็น Unix Timestamp
 * category : ต้องเก็บประเภทสินค้าและประเภทสินค้าที่เป็น Parent
-* salteDate & editDate : เก็็บข้อมูลแบบ Long
+* salteDate & editDate : เก็บข้อมูลแบบ Long
 
 ## Schema
 ``` json
