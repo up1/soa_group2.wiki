@@ -7,7 +7,7 @@ Category เป็น Collection ที่เก็บข้อมูลปร�
 * id : ต้องเป็นค่าที่สุ่มขึ้นและต้องไม่ซ้ำกัน
 * name : ชื่อของประเภทสินค้าปัจจุบัน
 * parents : array ของชื่อป่่่่ระเภทสินค้าที่ category นี้สืบทอดมา
-* childs : array ของชื่อป่่่่ระเภทสินค้าที่สืบทอด category นี้
+* children : array ของชื่อป่่่่ระเภทสินค้าที่สืบทอด category นี้
 
 ## Schema
 ``` json
@@ -15,7 +15,7 @@ Category เป็น Collection ที่เก็บข้อมูลปร�
     "id" : "รหัสประเภทสินค้",
     "name" : "ชื่อประเภทสินค้า",
     "parent" : ["ประเภทสินค้าที่สืบทอดลงมา"],
-    "childs" : ["ประเภทสินค้าที่สืบทอด Category นี้"]
+    "children" : ["ประเภทสินค้าที่สืบทอด Category นี้"]
 }
 ```
 
@@ -26,7 +26,7 @@ public class Category{
     private String id;
     private String name;
     private ArrayList<String> parents;
-    private ArrayList<String> childs;
+    private ArrayList<String> children;
 }
 ```
 
@@ -35,7 +35,7 @@ public class Category{
   {
     "id": "58c946f3198e251b73ecd1ac",
     "name": "Electronic Accessory",
-    "childs": [
+    "children": [
       "Backup Battery"
     ],
     "parents": [
