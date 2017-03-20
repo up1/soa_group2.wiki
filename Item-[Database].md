@@ -36,8 +36,8 @@ public class Item{
     private String detail;
     private double price;
     private int amount;
-    private String saleDate;
-    private String editDate;
+    private long saleDate;
+    private long editDate;
     private String category;
 }
 ```
@@ -51,7 +51,7 @@ public class Item{
     "detail" : "Caption Swear Police edition",
     "price" : "27500",
     "amount" : "420",
-    "saleDate" : "19/3/2017",
+    "saleDate" : "123213231",
     "editDate" : "null",
     "category" : "Mobile and Tablet"
   }
