@@ -23,5 +23,5 @@
     * [Product](https://github.com/up1/soa_group2/wiki/Product-%5BDatabase%5D)
     * [Cart](https://github.com/up1/soa_group2/wiki/Cart-%5BDatabase%5D)
     * [Purchase Order](https://github.com/up1/soa_group2/wiki/PurchaseOrder-%5BDatabase%5D)
-    * [SaleHistory]()
+    * [SaleHistory](https://github.com/up1/soa_group2/wiki/SaleHistory-%5BDatabase%5D)
     * [BuyHistory](https://github.com/up1/soa_group2/wiki/Buy-History)
