@@ -13,7 +13,7 @@
 | /buyhistory | POST | Create a buy history |
 | /buyhistory/{memberId} | GET | Get a list of selected member&#39;s buy history |
 | /buyhistory/{memberId}/{poNumber} | GET | Get an information of selected purchase order |
-| /salehistory | POST | Get a list of |
+| /salehistory | POST | Create salehistory |
 | /salehistory/member/{owner} | GET | Get a sale history of selected member   |
 | /salehistory/product/{productId} | GET | Get a product's sale history   |
 
