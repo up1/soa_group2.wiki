@@ -1,10 +1,13 @@
-## Get list items that selling.
+# Get list items that selling.
+## Requset Format
 ### `GET /sale`
-#### Header
+### Header
   * `Accept: "application/json"`
-#### Response
-  * `Status: 200`
-#### Body
+## Respone Format
+### Header
+  * `content-type: "application/json"`
+  * `status: 200`
+### Body
 ``` json
 [
   {
@@ -64,13 +67,16 @@
 ]
 ```
 ---------
-## Get selling item information.
+# Get selling item information.
+## Requset Format
 ### `GET /sale/{id}`
-#### Header
+### Header
   * `Accept: "application/json"`
-#### Response
+## Respone Format
+### Header
+  * `content-type: "application/json"`
   * `Status: 200`
-#### Body
+### Body
 ``` json
 {
   "id": "58cac2579e14bee8beb14cea",
@@ -92,13 +98,16 @@
 }
 ```
 ---------
-## Get a list of products base on category.
+# Get a list of products base on category.
+## Requset Format
 ### `GET /sale/category/{categoryName}`
-#### Header
+### Header
   * `Accept: "application/json"`
-#### Response
+## Respone Format
+### Header
+  * `content-type: "application/json"`
   * `Status: 200`
-#### Body
+### Body
 ``` json
 [
   {
@@ -176,12 +185,13 @@
 ]
 ```
 ---------
-## Create salehistory.
+# Create salehistory.
+## Request Format
 ### `POST /salehistory`
-#### Header
+### Header
   * `Accept: "application/json"`
   * `Content-Type: "application/json"`
-#### Body
+### Body
 ``` json
 {
     "id" : "1",
@@ -220,11 +230,11 @@
     "email" : "test@gmail.com"
 }
 ```
-### Response
-  * Status: 201
-#### Header
-  * `Accept: "application/json"`
-#### Body
+## Respone Format
+### Header
+  * `content-type: "application/json"`
+  * `status: 201`
+### Body
 ``` json
 [
   "58e23c27f09ebb97c551426a",
@@ -232,13 +242,17 @@
 ]
 ```
 ---------
-## Get a sale history of selected member.
+# Get a sale history of selected member.
+## Request Format
 ### `GET /salehistory/member/{owner}`
-#### Header
+## Header
   * `Accept: "application/json"`
-#### Response
-  * `Status: 200`
-#### Body
+
+## Response Format
+### Header
+   * `content-type: "application/json"`
+   * `Status: 200`
+### Body
 ``` json
 [ {
     "id": "58e2317bf09ebb97c5514268",
@@ -261,13 +275,17 @@
 ]
 ```
 ---------
-## Get a product's sale history.
+# Get a product's sale history.
+## Request Format
 ### `GET /salehistory/product/{productId}`
 #### Header
   * `Accept: "application/json"`
-#### Response
+
+## Response Format
+### Header
+  * `content-type: application/json`
   * `Status: 200`
-#### Body
+### Body
 ``` json
 [
   {
