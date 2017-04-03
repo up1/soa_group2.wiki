@@ -3,8 +3,8 @@
 
 | **Resource** | **HTTP Method** | **Description** |
 | --- | --- | --- |
-| /sales | GET | List items that selling |
-| /sales/{id} | GET | Get selling item information |
+| /sale | GET | List items that selling |
+| /sale/{id} | GET | Get selling item information |
 | /sale/category/{categoryName} | GET | Get a list of products  base on category |
 | /cart | POST | Create new cart |
 | /cart/{id} | POST | Add product to cart |
