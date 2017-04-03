@@ -63,3 +63,30 @@
   }
 ]
 ```
+## Get selling item information
+### `GET /sale/{id}`
+#### Header
+  * `Accept: "application/json"`
+#### Response
+  * `Status: 200`
+#### Body
+``` json
+{
+  "id": "58cac2579e14bee8beb14cea",
+  "name": "Nokia Avenger 4000",
+  "detail": "Captain Swear Police edition",
+  "price": 10900,
+  "amount": 420,
+  "owner": "Stan Lee",
+  "saleDate": 1489683031,
+  "editDate": null,
+  "category": {
+    "id": "58cac2019e14bee8beb14ce9",
+    "name": "Electronic Accessory",
+    "parents": [
+      "Mobile and Tablet"
+    ],
+    "children": null
+  }
+}
+```
