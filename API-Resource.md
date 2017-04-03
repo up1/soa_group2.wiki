@@ -14,8 +14,8 @@
 | /buyhistory/{memberId} | GET | Get a list of selected member&#39;s buy history |
 | /buyhistory/{memberId}/{poNumber} | GET | Get an information of selected purchase order |
 | /salehistory | POST | Get a list of |
-| /salehistory/{memberId} | GET | Get a sale history of selected member   |
-| /salehistory/{productId} | GET | Get a product's sale history   |
+| /salehistory/member/{memberId} | GET | Get a sale history of selected member   |
+| /salehistory/product/{productId} | GET | Get a product's sale history   |
 
 ## **Stock**
 
