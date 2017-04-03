@@ -1,11 +1,11 @@
-## *Get list items that selling.*
+### *Get list items that selling.*
 ``` GET /sale ```
-* Header
-  * Accept: "application/json"
-* Response
-  * Status: 200
-* Body
-```
+## Header
+  * `Accept: "application/json"`
+## Response
+  * `Status: 200`
+## Body
+``` json
 [
   {
     "id": "58cac2579e14bee8beb14cea",
