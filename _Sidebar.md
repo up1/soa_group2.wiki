@@ -17,6 +17,8 @@
     *  [API Blueprint](https://github.com/up1/soa_group2/wiki/API-Blueprint)
 * Resource
     *  [Sale](https://github.com/up1/soa_group2/wiki/Sale)
+    *  [Billing](https://github.com/up1/soa_group2/wiki/Billing)
+    *  [Stock](https://github.com/up1/soa_group2/wiki/Stock)
 * Database Models
     * [LogIn](https://github.com/up1/soa_group2/wiki/Log-In-%5BDatabase%5D)
     * [User](https://github.com/up1/soa_group2/wiki/User-%5BDatabase%5D)
