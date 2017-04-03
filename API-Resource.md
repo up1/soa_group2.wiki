@@ -3,13 +3,13 @@
 
 | **Resource** | **HTTP Method** | **Description** |
 | --- | --- | --- |
-| /sales | GET | list items that selling |
-| /sales/{id} | GET | get selling item information |
+| /sales | GET | List items that selling |
+| /sales/{id} | GET | Get selling item information |
 | /sale/category/{categoryName} | GET | Get a list of products  base on category |
-| /cart | POST | create new cart |
-| /cart/{id} | POST | add product to cart |
-| /cart/{id} | GET | get cart information |
-| /cart/{id} | PUT | update item in cart |
+| /cart | POST | Create new cart |
+| /cart/{id} | POST | Add product to cart |
+| /cart/{id} | GET | Get cart information |
+| /cart/{id} | PUT | Update item in cart |
 | /buyhistory | POST | Create a buy history |
 | /buyhistory/{memberId} | GET | Get a list of selected member&#39;s buy history |
 | /buyhistory/{memberId}/{poNumber} | GET | Get an information of selected purchase order |
@@ -68,12 +68,12 @@
 
 | **Resource** | **HTTP Method** | **Description** |
 | --- | --- | --- |
-| /member | GET | get list of members |
-| /member/{id} | GET | get member information |
-| /member/forgotpassword | POST | create new password to E-mail |
-| /member/forgotpassword | POST | use forgot password function |
-| /member/signup | POST | create new member |
-| /member/signin | POST | login |
-| /member/profile | GET | get member profile |
-| /member/profile | PUT | update member profile |
-| /member/logout | POST | logout |
+| /member | GET | Get list of members |
+| /member/{id} | GET | Get member information |
+| /member/forgotpassword | POST | Create new password to E-mail |
+| /member/forgotpassword | POST | Use forgot password function |
+| /member/signup | POST | Create new member |
+| /member/signin | POST | Login |
+| /member/profile | GET | Get member profile |
+| /member/profile | PUT | Update member profile |
+| /member/logout | POST | Logout |
