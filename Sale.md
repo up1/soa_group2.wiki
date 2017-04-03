@@ -63,7 +63,9 @@
   }
 ]
 ```
+---------
 ## Get selling item information
+---------
 ### `GET /sale/{id}`
 #### Header
   * `Accept: "application/json"`
