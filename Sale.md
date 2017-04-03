@@ -1,10 +1,10 @@
 ## *Get list items that selling.*
 ``` GET /sale ```
-Header
+## Header
 * Accept: "application/json"
-Response
+## Response
 * Status: 200
-Body
+## Body
 ```
 [
   {
