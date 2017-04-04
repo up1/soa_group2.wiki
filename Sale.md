@@ -185,6 +185,79 @@
 ]
 ```
 ---------
+# Create new shopping cart
+## Requset Format
+### `POST /cart`
+### Header
+  * `Accept: "application/json"`
+## Respone Format
+### Header
+  * `content-type: "application/json"`
+  * `Status: 200`
+### Body
+``` json
+{
+    "58e2b08cfa559cc1cb4d99e3"
+}
+```
+---------
+# Create new shopping cart
+## Requset Format
+### `POST /cart/{cartId}`
+### Header
+  * `Accept: "application/json"`
+## Respone Format
+### Header
+  * `content-type: "application/json"`
+  * `Status: 200`
+### Body
+``` json
+{
+    "58e2b08cfa559cc1cb4d99e3"
+}
+```
+---------
+# Get cart information
+## Requset Format
+### `GET /cart/{cartId}`
+### Header
+  * `Accept: "application/json"`
+### URL
+  * `/cart/58cf96c3177c9ec466a52683?productId=58cd1fb00153fb8a198c3887&amount=10`
+## Respone Format
+### Header
+  * `content-type: "application/json"`
+  * `Status: 200`
+### Body
+``` json
+{  
+    "id": "58e2c8acfa559cc1cb4d99e4",  
+    "cartType": 0,  
+    "ownerName": "anonymous",  
+    "products": [  list of products  ],
+    "createDate": 1491257516
+}
+```
+---------
+# Update item in cart
+## Requset Format
+### `PUT /cart/{cartId}`
+### Header
+  * `Accept: "application/json"`
+### Body
+``` json
+ {  
+    "id": "58e2c8acfa559cc1cb4d99e4",  
+    "cartType": 0,  
+    "ownerName": "anonymous",  
+    "products": [  list of products  ],
+    "createDate": 1491257516
+}
+## Respone Format
+### Header
+  * `content-type: "application/json"`
+  * `Status: 200`
+---------
 # Create salehistory.
 ## Request Format
 ### `POST /salehistory`
