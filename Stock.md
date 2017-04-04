@@ -151,7 +151,6 @@ Product's Image
 ### `GET /product/image/{productId}`
 ### Header
    * `Accept: "image/jpeg"`
-### Body
 ## Response Format
 ### Header
    * `Content-type: "image/jpeg"`
