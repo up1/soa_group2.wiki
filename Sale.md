@@ -253,6 +253,7 @@
     "products": [  list of products  ],
     "createDate": 1491257516
 }
+```
 ## Respone Format
 ### Header
   * `content-type: "application/json"`
