@@ -4,13 +4,14 @@
 
 * [How to Set Up JAVA_HOME](https://github.com/up1/soa_group2/wiki/How-to-Set-Up-JAVA_HOME)
 * [How to Set Up MAVEN_HOME](https://github.com/up1/soa_group2/wiki/How-To-Set-Up-MAVEN)
-* [How to Set Up MYSQL](https://github.com/up1/soa_group2/wiki/MYSQL)
+* [How to Set Up MYSQL](https://github.com/up1/soa_group2/wiki/How-to-setup-MYSQL)
 * [How to Set Up and Run Demo Service](https://github.com/up1/soa_group2/wiki/How-to-setup-&-run-demo-service)
 * [How to Set Up MongoDB](https://github.com/up1/soa_group2/wiki/How-to-setup-MongoDB)
 * [Web App user service Test](https://github.com/up1/soa_group2/wiki/Web-App-user-service-Test)
 
-## Test api
-*  [How to Test API with Silk](https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
+## API Utility
+* [How to Test API with Silk](https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
+* [Service Monitoring with Prometheus and Grafana](https://github.com/up1/soa_group2/wiki/Service-Monitoring-with-Prometheus-and-Grafana)
 
 ## API Design
 *  [API Requirement](https://github.com/up1/soa_group2/wiki/API-Requirement)
@@ -28,5 +29,5 @@
 * [Product](https://github.com/up1/soa_group2/wiki/Product-%5BDatabase%5D)
 * [Cart](https://github.com/up1/soa_group2/wiki/Cart-%5BDatabase%5D)
 * [Purchase Order](https://github.com/up1/soa_group2/wiki/PurchaseOrder-%5BDatabase%5D)
-* [Sale History](https://github.com/up1/soa_group2/wiki/SaleHistory-%5BDatabase%5D)
+* [SaleHistory](https://github.com/up1/soa_group2/wiki/SaleHistory-%5BDatabase%5D)
 * [BuyHistory](https://github.com/up1/soa_group2/wiki/Buy-History)
