@@ -7,8 +7,9 @@
     * [How to Set Up and Run Demo Service](https://github.com/up1/soa_group2/wiki/How-to-setup-&-run-demo-service)
     * [Running Demo Service with own server](https://github.com/up1/soa_group2/wiki/Web-App-user-service-Test)
 
-* API Testing
+* API Utility
     *  [How to Test API with Silk](https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
+    *  [Service Monitoring with Prometheus and Grafana](https://github.com/up1/soa_group2/wiki/Service-Monitoring-with-Prometheus-and-Grafana)
 
 * API Design
     *  [API Requirement](https://github.com/up1/soa_group2/wiki/API-Requirement)
