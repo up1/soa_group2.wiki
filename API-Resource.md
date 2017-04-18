@@ -69,7 +69,7 @@
 ## **Member**
 
 | **Resource** | **HTTP Method** | **Description** |
-| --- | --- | --- | |
+| --- | --- | --- |
 | /member/signup | POST | Create new member |
 | /member/signin | GET | Login |
 | /member/profile | GET | Get member profile |
