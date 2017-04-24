@@ -9,6 +9,7 @@ User เป็น Collection ที่เก็บเกี่ยวกับข
 * address : ที่อยู่
 * email : อีเมล
 * tel : เบอรโทรศัพท์
+* cartId : รหัสตระกร้าสินค้า
 
 ## Schema
 ``` json
@@ -20,6 +21,7 @@ User เป็น Collection ที่เก็บเกี่ยวกับข
     "address" : "ที่อยู่",
     "email" : "อีเมล",
     "tel" : "เบอรโทรศัพท์"
+    "cartId" : "รหัสตระกร้าสินค้า"
 }
 ```
 
@@ -33,13 +35,13 @@ public class User {
     private String address;
     private String email;
     private String tel;
-    
+    private String cartId;
 }
 ```
 
 ## Example
 ``` json
-  {
+{
     "username" : "rudiger",
     "name" : "rudiger Lee",
     "sex" : "M",
@@ -47,5 +49,6 @@ public class User {
     "address" : "52/3 Ladkarabang, Ladkrabang, bangkok 10520",
     "email" : "rudiger@hotmail.com",
     "tel" : "089-523-7814"
-  }
+    "cartId" : "58fe186a5908010005c52008"    
+}
 ```
