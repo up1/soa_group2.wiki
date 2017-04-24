@@ -20,7 +20,7 @@ User เป็น Collection ที่เก็บเกี่ยวกับข
     "birthDate" : "วันเกิด",
     "address" : "ที่อยู่",
     "email" : "อีเมล",
-    "tel" : "เบอรโทรศัพท์"
+    "tel" : "เบอรโทรศัพท์",
     "cartId" : "รหัสตระกร้าสินค้า"
 }
 ```
@@ -48,7 +48,7 @@ public class User {
     "birthDate" : "19/08/1993",
     "address" : "52/3 Ladkarabang, Ladkrabang, bangkok 10520",
     "email" : "rudiger@hotmail.com",
-    "tel" : "089-523-7814"
+    "tel" : "089-523-7814",
     "cartId" : "58fe186a5908010005c52008"    
 }
 ```
