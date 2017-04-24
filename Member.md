@@ -1,6 +1,6 @@
 # Sign In
 ## Requset Format
-### `Post /signin`
+### `Post /member/signin`
 ### Header
   * `content-type: "application/json"`
 ### Body
@@ -25,7 +25,7 @@
 
 # Sign Up
 ## Requset Format
-### `Post /signup`
+### `Post /member/signup`
 ### Header
   * `content-type: "application/json"`
 ### Body
@@ -55,7 +55,7 @@ mark //username
 
 # Member Profile
 ## Requset Format
-### `Get /profile`
+### `Get /member/profile`
 ### Header
   * `accept: "application/json"`
 ## Respone Format
