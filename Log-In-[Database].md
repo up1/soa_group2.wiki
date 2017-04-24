@@ -27,7 +27,7 @@ public class LogIn{
 ``` json
 {
     "username": "rudiger",
-    "password": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f9f4c3f526d0e52befa89"
+    "password": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f9f4c3f526d0e52befa89",
     "role" : ["user"]
 }
 ```
