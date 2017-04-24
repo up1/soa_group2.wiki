@@ -70,7 +70,7 @@
 
 | **Resource** | **HTTP Method** | **Description** |
 | --- | --- | --- |
-| /member/signup | POST | Create new member |
-| /member/signin | GET | Login |
-| /member/profile | GET | Get member profile |
-| /member/profile | PUT | Update member profile |
+|/signup | POST | Create new member |
+|/signin | GET | Login |
+| /profile | GET | Get member profile |
+| /profile | PUT | Update member profile |
