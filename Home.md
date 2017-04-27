@@ -13,7 +13,7 @@
 ## API Utility
 * [How to Test API with Silk](https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
 * [Service Monitoring with Prometheus and Grafana](https://github.com/up1/soa_group2/wiki/Service-Monitoring-with-Prometheus-and-Grafana)
-* [Automated Testing with Robot]()
+* [Automated Testing with Robot](https://github.com/up1/soa_group2/wiki/Automated-Testing-with-Robot)
 
 ## API Design
 *  [API Requirement](https://github.com/up1/soa_group2/wiki/API-Requirement)
