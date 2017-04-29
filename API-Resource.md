@@ -11,6 +11,7 @@
 | /cart/{id} | GET | Get cart information |
 | /cart/{id} | PUT | Update item in cart |
 | /cart/{id} | DELETE | Remove product from cart |
+| /cart/{id}/{productId} | PATCH | แก้ไขจำนวนสินค้าในcart |
 | /buyhistory | POST | Create a buy history |
 | /buyhistory/{memberId} | GET | Get a list of selected member&#39;s buy history |
 | /buyhistory/{memberId}/{poNumber} | GET | Get an information of selected purchase order |
