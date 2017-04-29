@@ -71,6 +71,6 @@
 | **Resource** | **HTTP Method** | **Description** |
 | --- | --- | --- |
 | /member/signup | POST | Create new member |
-| /member/signin | GET | Login |
+| /member/signin | POST| Login |
 | /member/profile | GET | Get member profile |
 | /member/profile | PUT | Update member profile |
