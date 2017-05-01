@@ -13,9 +13,9 @@ docker version
 
 3. Clone จาก Git ลง Docker
 ```
-git clone https://github.com/up1/demo-service.git
+git clone https://github.com/up1/soa_group2.git
 ```
-![](https://firebasestorage.googleapis.com/v0/b/sampletest-5f46a.appspot.com/o/G3.PNG?alt=media&token=ce7a4517-21c3-4882-859d-99646c6cd08c)
+![](https://firebasestorage.googleapis.com/v0/b/testproject-da832.appspot.com/o/2017-05-01_152244.jpg?alt=media&token=a6d1579d-cd28-423e-8595-60f9ced272a8)
 
 4. Change Drive ไปที่ ZALADA ลง maven
 ```
@@ -27,3 +27,16 @@ apt install maven
 apt install default-jdk
 ```
 ![](https://firebasestorage.googleapis.com/v0/b/sampletest-5f46a.appspot.com/o/G3-1.PNG?alt=media&token=8260b5f0-423d-423e-a94c-85bd3b775b01)
+
+6. Checkout git ไปที่ Develop
+```
+git checkout Develop
+```
+![](https://firebasestorage.googleapis.com/v0/b/testproject-da832.appspot.com/o/2017-05-01_152122.jpg?alt=media&token=903dd682-78d9-4d76-ae1b-820fe2029c9e)
+
+7. cd ไปยัง service ต่างๆเพื่อรันแต่ละ service
+```
+cd [tab]
+```
+![](https://firebasestorage.googleapis.com/v0/b/testproject-da832.appspot.com/o/2017-05-01_152049.jpg?alt=media&token=5227e00c-192e-4ce7-9624-11e179b2ffea)
+
