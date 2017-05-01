@@ -1,10 +1,10 @@
-
+***
 ## วิธีใช้ Robot Frame Work ด้วย Selenium Library
 ### โดยหลักๆ จะแบ่งเป็นส่วนๆ ดังนี้
- 1. Settings
- 2. Variables
- 3. Keywords
- 4. Test Cases
+ 1. **Settings**
+ 2. **Variables**
+ 3. **Keywords**
+ 4. **Test Cases**
 ***
 ### ส่วนแรก Settings
 สร้างไฟล์ .robot ขึ้นมาแล้วเปิด code editor แล้วใส่ setting ตามนี้
@@ -110,3 +110,4 @@ _**ในหนึ่ง test case ใช้ได้หลาย keyword แล
 * [Selenium 2 Document](http://robotframework.org/Selenium2Library/Selenium2Library.html)
 * [Selenium Best practices](http://www.howtoautomate.in.th/selenium-best-practices-should-know/)
 * [Github](https://github.com/robotframework/Selenium2Library)
+* [Example Code](https://gist.github.com/tomhero/0198e8ac86dec59deec81f5e7bad40f5) by [@Tomhero](https://github.com/tomhero)
