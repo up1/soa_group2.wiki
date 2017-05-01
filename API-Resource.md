@@ -55,7 +55,6 @@
 
 ## **Notification**
 
-| /notification/ | POST | create new notification |
 | /notification/bill | POST | Sent a bill notification email |
 | /notification/purchaseorder | POST | Sent a purchase order email |
 | /notification/payslip | POST | Sent a pay slip email |
