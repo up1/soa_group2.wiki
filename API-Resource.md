@@ -52,7 +52,6 @@
 | /payslip/{poNumber} | GET | Get pay slip file
 | /payslip/outoftime | GET | Get a list of pay slip that out of time |
 | /payslip/paid/{poNumber} | PATCH | Paid the pay slip |
-| /bill | GET | Get a list of bills |
 | /bill/{id} | GET | Get a bill&#39;s information |
 
 ## **Notification**
