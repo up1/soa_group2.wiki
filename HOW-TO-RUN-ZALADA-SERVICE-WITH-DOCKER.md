@@ -39,6 +39,7 @@ git checkout Develop
 ```
 cd [tab]
 ```
+เป็นการดูว่าเราจะเปิด service อะไรบ้าง
 ![](https://firebasestorage.googleapis.com/v0/b/testproject-da832.appspot.com/o/2017-05-01_152049.jpg?alt=media&token=5227e00c-192e-4ce7-9624-11e179b2ffea)
 
 7. build แต่ละ service
