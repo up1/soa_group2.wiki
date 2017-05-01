@@ -41,7 +41,7 @@ cd [tab]
 ```
 ![](https://firebasestorage.googleapis.com/v0/b/testproject-da832.appspot.com/o/2017-05-01_152049.jpg?alt=media&token=5227e00c-192e-4ce7-9624-11e179b2ffea)
 
-7. รันแต่ละ service
+7. build แต่ละ service
 ```
 mvn clean package docker:build
 ```
