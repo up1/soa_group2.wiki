@@ -21,6 +21,7 @@ git clone https://github.com/up1/soa_group2.git
 ```
 apt install maven
 ```
+![](https://firebasestorage.googleapis.com/v0/b/testproject-da832.appspot.com/o/2017-05-01_152916.jpg?alt=media&token=5b5431c3-2e82-49ce-b07a-a785611ccea6)
 
 5. ถ้ายังไม่มี jdk ให้ลง jdk ด้วย
 ```
