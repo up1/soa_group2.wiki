@@ -105,3 +105,8 @@ _**ในหนึ่ง test case ใช้ได้หลาย keyword แล
 > * ใช้แบบหาจาก Link Text เช่น
 >
 >   `Click Link     link=go top` -> `<div><a href='#'>go top</a></div>`
+***
+### Document ของ Selenium 2 Library และ อ้างอิง
+* [Selenium 2 Document](http://robotframework.org/Selenium2Library/Selenium2Library.html)
+* [Selenium Best practices](http://www.howtoautomate.in.th/selenium-best-practices-should-know/)
+* [Github](https://github.com/robotframework/Selenium2Library)
