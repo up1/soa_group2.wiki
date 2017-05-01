@@ -46,3 +46,9 @@ cd [tab]
 mvn clean package docker:build
 ```
 ![](https://firebasestorage.googleapis.com/v0/b/testproject-da832.appspot.com/o/2017-05-01_153133.jpg?alt=media&token=3a25afbc-54bd-461b-b1da-60765c7f5dfe)
+
+8. run service แต่ละอัน
+```
+docker run -d --name mongodb-zalada-member -e AUTH=no tutum/mongodb
+
+```
