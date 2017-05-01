@@ -55,7 +55,6 @@
 
 ## **Notification**
 
-| /notification/purchaseorder | POST | Sent a purchase order email |
 | /notification/payslip | POST | Sent a pay slip email |
 | /notification/outofstock | POST | Sent a product out of stock notification to its owner |
 
