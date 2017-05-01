@@ -12,7 +12,7 @@
 ```robot
 *** Settings ***
 Library           Selenium2Library
-Test Setup        Start browser
+Test Setup        Start Browser
 Test Teardown     Close All Browsers
 ```
 > เป็นการ setting เพื่อบอกว่าเป็นการ import **Selenium Library**
@@ -38,13 +38,45 @@ Keywords คือการกระทำที่เราตั้งค่�
 
 ```robot
 *** Keywords ***
-Start browser
+Start Browser
     Open Browser    ${TESTADDRESS}    ${BROWSER}
     Maximize Browser Window
+Check Rick Roll
+    Wait Until Page Contains Element    tag=video    ${TENSECOND}
+    Sleep     ${TENSECOND}
+    Page Should Contain    Rick Astley - Never Gonna Give You Up
+    Page Should Contain    RickAstleyVEVO
 ```
 > จาก code ข้างบน จะทำการสร้าง keyword ชื่อ **Start browser** ขึ้นมา ซึ่งเมื่อเราเอา keyword ไปใช้จริงจะเกิดการกระทำ 2 อย่าง ดังนี้
 >> 1. เปิดเว็บบราวเซอร์ จาก ตัวแปร **${BROWSER}** ซึ่งก็คือ google chrome นั่นเอง
 >> 2. ขยายหน้าต่่างเว็บบราวเซอร์ให้เต็มจอ
 
-_**หมายเหตุ การตั้ง keyword นั้นต้องพิมพ์ชื่อ keyword และเคาะ enter หนึ่งครั้งเพื่อเว้นบรรทัด เสร็จแล้วก็ต้องเว้นวรรค 4 space (ด้วยการเคาะ spacebar) แล้วจึงใส่ คำสั่งว่า จะให้ทำอะไร และก็ต้องดูว่า คำสั่งนั้นต้องการ argument ด้วยหรือไม่ ถ้ามีเช่น คำสั่ง Open Browser เมื่อพิมพ์ Open Browser เสร็จก็ต้อง เว้นวรรค 4 space แล้วจึงใส่ค่า argument ต่างๆ ดังตัวอย่างข้างต้น_
+_**หมายเหตุ การตั้ง keyword นั้นต้องพิมพ์ชื่อ keyword (แนะนำให้ตั้งชื่อแบบCapitalize) และเคาะ enter หนึ่งครั้งเพื่อเว้นบรรทัด เสร็จแล้วก็ต้องเว้นวรรค 4 space (ด้วยการเคาะ spacebar 4 ครั้ง) แล้วจึงใส่ คำสั่งว่า จะให้ทำอะไร และก็ต้องดูว่า คำสั่งนั้นต้องการ argument ด้วยหรือไม่ ถ้ามีเช่น คำสั่ง Open Browser เมื่อพิมพ์ Open Browser เสร็จก็ต้อง เว้นวรรค 4 space แล้วจึงใส่ค่า argument ต่างๆ ดังตัวอย่างข้างต้น_
 ***
+### ส่วนที่สี่ Test Cases
+
+Test Cases เป็นส่วนที่เอาไว้ รัน test case ต่างๆ ตามที่เราเขียนลงไป
+
+```robot
+*** Test Cases ***
+ทดสอบค้นหาเพลง never gonna give you up ด้วยการค้นหาแบบเต็มคำ
+    Input Text    masthead-search-term    never gonna give you up
+    Click Button    xpath=//*[@id="search-btn"]
+    Wait Until Page Contains    Rick Astley    ${FIVESECOND}
+    Wait Until Page Contains Element    link=Rick Astley - Never Gonna Give You Up
+    Click Link     link=Rick Astley - Never Gonna Give You Up
+    Check Rick Roll
+
+ทดสอบค้นหาเพลง never gonna give you up ด้วยการค้นหาแบบไม่เต็มคำ
+    Input Text    masthead-search-term    never gonna
+    Click Button    xpath=//*[@id="search-btn"]
+    Wait Until Page Contains    Rick Astley    ${FIVESECOND}
+    Wait Until Page Contains Element    link=Rick Astley - Never Gonna Give You Up
+    Click Link     link=Rick Astley - Never Gonna Give You Up
+    Check Rick Roll
+```
+> จาก code ดังกล่าว จะ ทำการทดสอบ 2 test case โดยมีชื่อ test case ว่า 
+> * "ทดสอบค้นหาเพลง never gonna give you up ด้วยการค้นหาแบบเต็มคำ"
+> * "ทดสอบค้นหาเพลง never gonna give you up ด้วยการค้นหาแบบไม่เต็มคำ"
+
+_**ในหนึ่ง test case ใช้ได้หลาย keyword และสามารถใช้ได้ทั้ง keyword ที่เราสร้างขึ้นมาหรือจะใช้ default keyword ของ Selenium2Library ก็ได้_
