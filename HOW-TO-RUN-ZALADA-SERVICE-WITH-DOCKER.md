@@ -55,5 +55,6 @@ docker run -d --name mongodb-zalada-billing -e AUTH=no tutum/mongodb
 
 docker run -d --name service-member --link mongodb-zalada-member -p 9004:9004 -e "JAVA_OPTS=-Xmx56m" zalada/service-member
 docker run -d --name service-stock --link mongodb-zalada-stock -p 9001:9001 -e "JAVA_OPTS=-Xmx56m" zalada/service-stockmanage
+docker run -d --name service-sale --link mongodb-zalada-stock -p 9003:9003 -e "JAVA_OPTS=-Xmx56m" zalada/service-sale
 
 ```
