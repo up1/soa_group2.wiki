@@ -7,6 +7,7 @@
     * [How to Set Up and Run Demo Service](https://github.com/up1/soa_group2/wiki/How-to-setup-&-run-demo-service)
     * [Running Demo Service with own server](https://github.com/up1/soa_group2/wiki/Web-App-user-service-Test)
     * [Deploy Sprint Boot with Docker](https://github.com/up1/soa_group2/wiki/Deploy-Spring-Boot-with-Docker)
+    * [How to Run ZALADA Service with Docker](https://github.com/up1/soa_group2/wiki/HOW-TO-RUN-ZALADA-SERVICE-WITH-DOCKER)
 
 * API Utility
     *  [How to Test API with Silk](https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
