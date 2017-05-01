@@ -55,7 +55,6 @@
 
 ## **Notification**
 
-| /notification | GET | get list of notifications |
 | /notification/{id} | GET | get notification information |
 | /notification/ | POST | create new notification |
 | /notification/bill | POST | Sent a bill notification email |
