@@ -55,7 +55,6 @@
 
 ## **Notification**
 
-| /notification/outofstock | POST | Sent a product out of stock notification to its owner |
 
 ## **Member**
 
