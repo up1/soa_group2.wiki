@@ -58,3 +58,9 @@ docker run -d --name service-stock --link mongodb-zalada-stock -p 9001:9001 -e "
 docker run -d --name service-sale --link mongodb-zalada-stock -p 9003:9003 -e "JAVA_OPTS=-Xmx56m" zalada/service-sale
 docker run -d --name service-billing --link mongodb-zalada-billing -p 9002:9002 -e "JAVA_OPTS=-Xmx56m" zalada/service-billing
 ```
+
+9.เช็ค docker
+```
+docker ps
+```
+![](https://firebasestorage.googleapis.com/v0/b/testproject-da832.appspot.com/o/2017-05-01_160610.jpg?alt=media&token=be29b1be-cbbf-465c-8446-a428ce1c7ad0)
