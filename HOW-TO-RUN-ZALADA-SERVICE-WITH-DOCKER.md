@@ -17,7 +17,7 @@ git clone https://github.com/up1/demo-service.git
 ```
 ![](https://firebasestorage.googleapis.com/v0/b/sampletest-5f46a.appspot.com/o/G3.PNG?alt=media&token=ce7a4517-21c3-4882-859d-99646c6cd08c)
 
-4. Change Drive ไปที่ user-service ลง maven
+4. Change Drive ไปที่ ZALADA ลง maven
 ```
 apt install maven
 ```
