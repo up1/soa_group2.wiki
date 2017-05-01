@@ -9,6 +9,7 @@
 * [How to Set Up MongoDB](https://github.com/up1/soa_group2/wiki/How-to-setup-MongoDB)
 * [Web App user service Test](https://github.com/up1/soa_group2/wiki/Web-App-user-service-Test)
 * [Deploy Sprint Boot with Docker](https://github.com/up1/soa_group2/wiki/Deploy-Spring-Boot-with-Docker)
+* [How to Run ZALADA Service with Docker](https://github.com/up1/soa_group2/wiki/HOW-TO-RUN-ZALADA-SERVICE-WITH-DOCKER)
 
 ## API Utility
 * [How to Test API with Silk](https://github.com/up1/soa_group2/wiki/API-Test-with-Silk)
