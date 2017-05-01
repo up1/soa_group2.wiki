@@ -85,4 +85,11 @@ _**ในหนึ่ง test case ใช้ได้หลาย keyword แล
 ## การใช้ default keyword เบื้องต้น
 
 ### รู้จัก locator กันก่อน
- ปกติเวลาเราใช้ default keyword เช่น `Click Link` keyword นี้ต้องการ argument ที่เป็น **locator เพื่อบอกว่า จะให้ไปคลิ๊กที่แห่งหนใด**
+ ปกติเวลาเราใช้ default keyword เช่น `Click Element` keyword นี้ต้องการ argument ที่เป็น **locator เพื่อบอกว่า จะให้ไปคลิ๊กที่แห่งหนใด**
+> ตัวอย่างการใช้ locator
+> * ใช้แบบหาจาก HTML element id เช่น `Click Element    id=search-btn` <- `<button id='search-btn'>Search</button>`
+> * ใช้แบบหาจาก HTML DOM element เช่น `Click Element    dom=document.links[11]` <- `<a href="#">Go to 11 street</a>`
+> * ใช้แบบหาจาก HTML name attribute เช่น `Input Text    name=search-box  lorem ipsum` <- `<input name='search-box' />`
+> * ใช้แบบหาจาก CSS Selectors เช่น `Click Element    css=div.my-button` <- `<div><button class='my-button'></button></div>`
+> * ใช้แบบหาจาก XPATH เช่น `Click Element    xpath=//*[@id="search-btn"]` <- `<div><button id='search-btn'>Search</button></div>`
+> * ใช้แบบหาจาก Link Text เช่น `Click Link     link=go top` <- `<div><a href='#'>go top</a></div>`
