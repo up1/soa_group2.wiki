@@ -55,6 +55,7 @@
 
 ## **Member**
 
+| **Resource** | **HTTP Method** | **Description** |
 | --- | --- | --- |
 | /member/signup | POST | Create new member |
 | /member/signin | POST| Login |
