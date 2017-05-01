@@ -53,8 +53,6 @@
 | /payslip/outoftime | GET | Get a list of pay slip that out of time |
 | /payslip/paid/{poNumber} | PATCH | Paid the pay slip |
 
-## **Notification**
-
 ## **Member**
 
 | --- | --- | --- |
