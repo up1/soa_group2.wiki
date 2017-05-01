@@ -51,5 +51,6 @@ mvn clean package docker:build
 ```
 docker run -d --name mongodb-zalada-member -e AUTH=no tutum/mongodb
 docker run -d --name mongodb-zalada-stock -e AUTH=no tutum/mongodb
+docker run -d --name mongodb-zalada-billing -e AUTH=no tutum/mongodb
 
 ```
