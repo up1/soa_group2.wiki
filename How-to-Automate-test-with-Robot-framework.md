@@ -13,5 +13,7 @@
 *** Settings ***
 Library           Selenium2Library
 ```
-_เป็นการ setting เพื่อบอกว่าใช้ Selenium Library_
+>เป็นการ setting เพื่อบอกว่าใช้ **Selenium Library**
+
+_**หมายเหตุ คำว่า Library กับ Selenium2Library ต้องห่างกัน 4 space ขึ้นไปเท่านั้น_
 ***
