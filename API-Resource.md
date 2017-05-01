@@ -55,7 +55,6 @@
 
 ## **Notification**
 
-| **Resource** | **HTTP Method** | **Description** |
 | --- | --- | --- |
 | /notification | GET | get list of notifications |
 | /notification/{id} | GET | get notification information |
