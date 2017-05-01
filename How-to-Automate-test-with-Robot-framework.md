@@ -101,7 +101,7 @@ _**ในหนึ่ง test case ใช้ได้หลาย keyword แล
 >   `Click Element    css=div.my-button` -> `<div><button class='my-button'></button></div>`
 > * ใช้แบบหาจาก XPATH เช่น
 >
->   `Click Element    xpath=//*[@id="search-btn"]` -> `<div><button id='search-btn'>Search</button></div>`
+>   `Click Element    xpath=//*[@id="btn"]` -> `<div><button id='btn'>Search</button></div>`
 > * ใช้แบบหาจาก Link Text เช่น
 >
 >   `Click Link     link=go top` -> `<div><a href='#'>go top</a></div>`
