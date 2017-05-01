@@ -80,3 +80,9 @@ Test Cases เป็นส่วนที่เอาไว้ รัน test ca
 > * "ทดสอบค้นหาเพลง never gonna give you up ด้วยการค้นหาแบบไม่เต็มคำ"
 
 _**ในหนึ่ง test case ใช้ได้หลาย keyword และสามารถใช้ได้ทั้ง keyword ที่เราสร้างขึ้นมาหรือจะใช้ default keyword ของ Selenium2Library ก็ได้_
+***
+
+## การใช้ default keyword เบื้องต้น
+
+### รู้จัก locator กันก่อน
+ ปกติเวลาเราใช้ default keyword เช่น `Click Link` keyword นี้ต้องการ argument ที่เป็น **locator เพื่อบอกว่า จะให้ไปคลิ๊กที่แห่งหนใด**
