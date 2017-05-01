@@ -50,5 +50,6 @@ mvn clean package docker:build
 8. run service แต่ละอัน
 ```
 docker run -d --name mongodb-zalada-member -e AUTH=no tutum/mongodb
+docker run -d --name mongodb-zalada-stock -e AUTH=no tutum/mongodb
 
 ```
